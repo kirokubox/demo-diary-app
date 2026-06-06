@@ -1,0 +1,283 @@
+:root {
+  color: #26322f;
+  background: #f5f1e8;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    sans-serif;
+  font-synthesis: none;
+  line-height: 1.6;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button,
+.file-button {
+  align-items: center;
+  background: #386641;
+  border: 0;
+  border-radius: 6px;
+  color: #fff;
+  cursor: pointer;
+  display: inline-flex;
+  font-weight: 700;
+  justify-content: center;
+  min-height: 44px;
+  padding: 10px 16px;
+}
+
+button:hover,
+.file-button:hover {
+  background: #2f5536;
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+.file-button:focus-within {
+  outline: 3px solid #c9824a;
+  outline-offset: 2px;
+}
+
+.secondary-button {
+  background: #eef2e4;
+  color: #26322f;
+}
+
+.secondary-button:hover {
+  background: #e0e7cf;
+}
+
+.danger-button {
+  background: #b94a48;
+}
+
+.danger-button:hover {
+  background: #9f3e3c;
+}
+
+.app-shell {
+  margin: 0 auto;
+  max-width: 1040px;
+  padding: 28px 18px 48px;
+}
+
+.app-header {
+  margin-bottom: 22px;
+}
+
+.app-header h1 {
+  font-size: 2rem;
+  line-height: 1.25;
+  margin: 0 0 8px;
+}
+
+.app-header p,
+.note,
+.empty {
+  color: #5e675f;
+  margin: 0;
+}
+
+.sample-note {
+  font-size: 0.95rem;
+  margin-top: 6px !important;
+}
+
+.panel,
+.entry-card {
+  background: #fffdf8;
+  border: 1px solid #ddd5c2;
+  border-radius: 8px;
+  box-shadow: 0 10px 25px rgba(51, 50, 42, 0.06);
+}
+
+.panel {
+  margin-bottom: 18px;
+  padding: 18px;
+}
+
+.section-title {
+  align-items: center;
+  display: flex;
+  gap: 12px;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+
+.section-title h2 {
+  font-size: 1.2rem;
+  margin: 0;
+}
+
+.section-title span {
+  color: #6e765f;
+  font-weight: 700;
+}
+
+.message {
+  background: #edf6e8;
+  border: 1px solid #cfe3c5;
+  border-radius: 6px;
+  color: #2f5536;
+  margin: 0 0 14px;
+  padding: 10px 12px;
+}
+
+.form-grid {
+  display: grid;
+  gap: 14px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+label {
+  color: #3d453f;
+  display: grid;
+  font-weight: 700;
+  gap: 6px;
+}
+
+input,
+select,
+textarea {
+  background: #fff;
+  border: 1px solid #cfc7b4;
+  border-radius: 6px;
+  color: #26322f;
+  min-height: 44px;
+  padding: 10px 12px;
+  width: 100%;
+}
+
+textarea {
+  margin-top: 14px;
+  resize: vertical;
+}
+
+.button-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.file-button input {
+  height: 1px;
+  opacity: 0;
+  overflow: hidden;
+  position: absolute;
+  width: 1px;
+}
+
+.backup-panel {
+  background: #fbf9f2;
+}
+
+.entries-area {
+  margin-top: 24px;
+}
+
+.entry-list {
+  display: grid;
+  gap: 14px;
+}
+
+.entry-card {
+  padding: 16px;
+}
+
+.entry-card-header {
+  align-items: flex-start;
+  display: flex;
+  gap: 12px;
+  justify-content: space-between;
+}
+
+.entry-card h3 {
+  font-size: 1.1rem;
+  margin: 0;
+}
+
+.entry-card p {
+  margin: 0;
+}
+
+.card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: flex-end;
+}
+
+.entry-meta {
+  color: #5e675f;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  margin-top: 12px;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 12px;
+}
+
+.tags span {
+  background: #f0ead9;
+  border-radius: 999px;
+  color: #4f593f;
+  font-size: 0.9rem;
+  padding: 3px 9px;
+}
+
+.entry-body {
+  margin-top: 12px !important;
+  white-space: pre-wrap;
+}
+
+@media (max-width: 680px) {
+  .app-shell {
+    padding: 20px 12px 36px;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .entry-card-header {
+    display: grid;
+  }
+
+  .card-actions,
+  .button-row {
+    width: 100%;
+  }
+
+  .card-actions button,
+  .button-row button,
+  .file-button {
+    flex: 1 1 140px;
+  }
+}
